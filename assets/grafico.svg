@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
+  <rect width="880" height="460" rx="24" fill="#04222b"/>
+  <text x="48" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#e8fbff">Chuva média anual por bioma</text>
+  <text x="48" y="70" font-family="sans-serif" font-size="14" fill="#7fb6c4">mm/ano aproximados · ARA 141 Geografia Viva · valores educativos</text>
+  <line x1="48" y1="390" x2="840" y2="390" stroke="#1d5a6b" stroke-width="2"/>
+  <g font-family="sans-serif">
+  <rect x="70" y="80" width="92" height="310" rx="10" fill="#2ee6a8" opacity="0.9"/>
+  <text x="116" y="68" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8fbff">2300</text>
+  <text x="116" y="418" text-anchor="middle" font-size="16" fill="#bfe9f2">Amazônia</text>
+  <text x="116" y="440" text-anchor="middle" font-size="12" fill="#7fb6c4">equatorial úmido</text>
+  <rect x="202" y="147" width="92" height="243" rx="10" fill="#4cc9f0" opacity="0.9"/>
+  <text x="248" y="135" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8fbff">1800</text>
+  <text x="248" y="418" text-anchor="middle" font-size="16" fill="#bfe9f2">Mata Atlântica</text>
+  <text x="248" y="440" text-anchor="middle" font-size="12" fill="#7fb6c4">tropical úmido</text>
+  <rect x="334" y="188" width="92" height="202" rx="10" fill="#ffd166" opacity="0.9"/>
+  <text x="380" y="176" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8fbff">1500</text>
+  <text x="380" y="418" text-anchor="middle" font-size="16" fill="#bfe9f2">Cerrado</text>
+  <text x="380" y="440" text-anchor="middle" font-size="12" fill="#7fb6c4">tropical sazonal</text>
+  <rect x="466" y="201" width="92" height="189" rx="10" fill="#b8f26d" opacity="0.9"/>
+  <text x="512" y="189" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8fbff">1400</text>
+  <text x="512" y="418" text-anchor="middle" font-size="16" fill="#bfe9f2">Pampa</text>
+  <text x="512" y="440" text-anchor="middle" font-size="12" fill="#7fb6c4">subtropical</text>
+  <rect x="598" y="228" width="92" height="162" rx="10" fill="#7bf1d3" opacity="0.9"/>
+  <text x="644" y="216" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8fbff">1200</text>
+  <text x="644" y="418" text-anchor="middle" font-size="16" fill="#bfe9f2">Pantanal</text>
+  <text x="644" y="440" text-anchor="middle" font-size="12" fill="#7fb6c4">tropical sazonal</text>
+  <rect x="730" y="296" width="92" height="94" rx="10" fill="#ff9f6e" opacity="0.9"/>
+  <text x="776" y="284" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8fbff">700</text>
+  <text x="776" y="418" text-anchor="middle" font-size="16" fill="#bfe9f2">Caatinga</text>
+  <text x="776" y="440" text-anchor="middle" font-size="12" fill="#7fb6c4">semiárido</text>
+  </g>
+</svg>
